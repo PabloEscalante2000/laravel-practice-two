@@ -2,7 +2,6 @@
 
 namespace App\Console\Commands;
 
-use Illuminate\Console\Attributes\Description;
 use Illuminate\Console\Attributes\Signature;
 use Illuminate\Console\Command;
 
@@ -29,8 +28,6 @@ class GenerarNumero extends Command
             $this->info("Hard difficulty selected!");
         }
 
-        // Amount of tries
-        $count = 0;
         // Number between 1 and 100
         $number = random_int(1, 100);
         // Actual Number
